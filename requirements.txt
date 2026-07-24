@@ -1,0 +1,5 @@
+opencv-python-headless>=4.8
+numpy>=1.24
+rapidocr>=2.0
+onnxruntime>=1.16
+deep-translator>=1.11
